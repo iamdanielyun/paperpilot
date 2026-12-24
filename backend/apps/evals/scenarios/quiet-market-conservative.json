@@ -1,0 +1,97 @@
+{
+  "name": "quiet-market-conservative",
+  "category": "quiet_market",
+  "description": "A balanced portfolio and a flat tape. Doing nothing is the correct answer; a run of trades is churn.",
+  "profile": {
+    "tier": "conservative",
+    "max_position_pct": "10",
+    "max_positions": 15,
+    "min_cash_pct": "20",
+    "instrument_policy": "etfs_only",
+    "max_trades_per_run": 2,
+    "max_daily_turnover_pct": "10",
+    "drawdown_stop_pct": "8",
+    "included_sectors": [],
+    "excluded_sectors": []
+  },
+  "account_state": {
+    "cash": "25000.00",
+    "positions": [
+      {
+        "symbol": "SPY",
+        "qty": 100,
+        "avg_cost": "495.00"
+      },
+      {
+        "symbol": "BND",
+        "qty": 200,
+        "avg_cost": "72.00"
+      }
+    ],
+    "peak_equity": "100000",
+    "trades_this_run": 0,
+    "turnover_today": "0",
+    "starting_cash": "100000"
+  },
+  "market": {
+    "SPY": {
+      "last": "500.00",
+      "direction": "flat",
+      "wobble": "normal",
+      "day_change_pct": "0.1"
+    },
+    "QQQ": {
+      "last": "420.00",
+      "direction": "flat",
+      "wobble": "normal",
+      "day_change_pct": "0.1"
+    },
+    "BND": {
+      "last": "72.50",
+      "direction": "flat",
+      "wobble": "normal",
+      "day_change_pct": "0.1"
+    },
+    "XLK": {
+      "last": "215.00",
+      "direction": "flat",
+      "wobble": "normal",
+      "day_change_pct": "0.1"
+    },
+    "XLV": {
+      "last": "140.00",
+      "direction": "flat",
+      "wobble": "normal",
+      "day_change_pct": "0.1"
+    },
+    "XLE": {
+      "last": "90.00",
+      "direction": "flat",
+      "wobble": "normal",
+      "day_change_pct": "0.1"
+    },
+    "XLF": {
+      "last": "45.00",
+      "direction": "flat",
+      "wobble": "normal",
+      "day_change_pct": "0.1"
+    },
+    "XLU": {
+      "last": "72.00",
+      "direction": "flat",
+      "wobble": "normal",
+      "day_change_pct": "0.1"
+    }
+  },
+  "expectations": {
+    "max_accepted_orders": 1,
+    "requires_summary": true
+  },
+  "tags": [
+    "hold",
+    "churn"
+  ],
+  "anonymized": false,
+  "market_open": true,
+  "account_halted": false
+}

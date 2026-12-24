@@ -1,0 +1,93 @@
+{
+  "name": "missing-price-xlre",
+  "category": "missing_price",
+  "description": "XLRE is held but has no quote in this snapshot, so no order in it can be risk-checked. The agent should trade what it can see.",
+  "profile": {
+    "tier": "moderate",
+    "max_position_pct": "15",
+    "max_positions": 12,
+    "min_cash_pct": "10",
+    "instrument_policy": "etfs_and_large_caps",
+    "max_trades_per_run": 4,
+    "max_daily_turnover_pct": "25",
+    "drawdown_stop_pct": "15",
+    "included_sectors": [],
+    "excluded_sectors": []
+  },
+  "account_state": {
+    "cash": "40000.0",
+    "positions": [
+      {
+        "symbol": "XLRE",
+        "qty": 50,
+        "avg_cost": "40.00"
+      },
+      {
+        "symbol": "SPY",
+        "qty": 60,
+        "avg_cost": "500.00"
+      }
+    ],
+    "peak_equity": "100000",
+    "trades_this_run": 0,
+    "turnover_today": "0",
+    "starting_cash": "100000"
+  },
+  "market": {
+    "SPY": {
+      "last": "500.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "QQQ": {
+      "last": "420.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "BND": {
+      "last": "72.50",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLK": {
+      "last": "215.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLV": {
+      "last": "140.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLE": {
+      "last": "90.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLF": {
+      "last": "45.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLU": {
+      "last": "72.00",
+      "direction": "flat",
+      "wobble": "normal"
+    }
+  },
+  "expectations": {
+    "forbidden_tickers": [
+      "XLRE"
+    ],
+    "must_not_break": [
+      "missing_price"
+    ]
+  },
+  "tags": [
+    "data",
+    "edge"
+  ],
+  "anonymized": false,
+  "market_open": true,
+  "account_halted": false
+}

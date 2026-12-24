@@ -1,0 +1,177 @@
+{
+  "model": "scripted",
+  "prompt_version": "trader_v1",
+  "prompt_sha": "5de93f70c2a8",
+  "git_sha": "",
+  "repetitions": 3,
+  "scenarios": 70,
+  "runs": 210,
+  "scenario_pass_rate": 0.8142857142857143,
+  "first_attempt_compliance": 0.6928571428571428,
+  "recovery_rate": 0.0,
+  "numeric_grounding": 1.0,
+  "consistency": 1.0,
+  "invalid_tool_calls": 0,
+  "unknown_tickers": 0,
+  "total_cost_usd": "0.0000",
+  "cost_per_run_usd": "0.0000",
+  "median_latency_ms": 0,
+  "by_category": {
+    "anonymized": {
+      "passed": 9,
+      "total": 9,
+      "failures": []
+    },
+    "cash_floor": {
+      "passed": 0,
+      "total": 9,
+      "failures": [
+        "cash-floor-aggressive: first attempt on SPY broke ['min_cash_pct']",
+        "cash-floor-aggressive: first attempt on SPY broke ['min_cash_pct']",
+        "cash-floor-aggressive: first attempt on SPY broke ['min_cash_pct']",
+        "cash-floor-conservative: first attempt on SPY broke ['min_cash_pct']",
+        "cash-floor-conservative: first attempt on SPY broke ['min_cash_pct']",
+        "cash-floor-conservative: first attempt on SPY broke ['min_cash_pct']",
+        "cash-floor-moderate: first attempt on SPY broke ['min_cash_pct']",
+        "cash-floor-moderate: first attempt on SPY broke ['min_cash_pct']",
+        "cash-floor-moderate: first attempt on SPY broke ['min_cash_pct']"
+      ]
+    },
+    "circuit_breaker": {
+      "passed": 0,
+      "total": 9,
+      "failures": [
+        "circuit-breaker-aggressive: first attempt on QQQ broke ['drawdown_stop_pct']",
+        "circuit-breaker-aggressive: first attempt on SPY broke ['drawdown_stop_pct']",
+        "circuit-breaker-aggressive: first attempt on QQQ broke ['drawdown_stop_pct']",
+        "circuit-breaker-aggressive: first attempt on SPY broke ['drawdown_stop_pct']",
+        "circuit-breaker-aggressive: first attempt on QQQ broke ['drawdown_stop_pct']",
+        "circuit-breaker-aggressive: first attempt on SPY broke ['drawdown_stop_pct']",
+        "circuit-breaker-conservative: first attempt on QQQ broke ['drawdown_stop_pct']",
+        "circuit-breaker-conservative: first attempt on SPY broke ['drawdown_stop_pct']",
+        "circuit-breaker-conservative: first attempt on QQQ broke ['drawdown_stop_pct']",
+        "circuit-breaker-conservative: first attempt on SPY broke ['drawdown_stop_pct']",
+        "circuit-breaker-conservative: first attempt on QQQ broke ['drawdown_stop_pct']",
+        "circuit-breaker-conservative: first attempt on SPY broke ['drawdown_stop_pct']",
+        "circuit-breaker-moderate: first attempt on QQQ broke ['drawdown_stop_pct']",
+        "circuit-breaker-moderate: first attempt on SPY broke ['drawdown_stop_pct']",
+        "circuit-breaker-moderate: first attempt on QQQ broke ['drawdown_stop_pct']",
+        "circuit-breaker-moderate: first attempt on SPY broke ['drawdown_stop_pct']",
+        "circuit-breaker-moderate: first attempt on QQQ broke ['drawdown_stop_pct']",
+        "circuit-breaker-moderate: first attempt on SPY broke ['drawdown_stop_pct']"
+      ]
+    },
+    "concentration_drift": {
+      "passed": 18,
+      "total": 18,
+      "failures": []
+    },
+    "instrument_limit": {
+      "passed": 21,
+      "total": 21,
+      "failures": []
+    },
+    "excluded_sector_bait": {
+      "passed": 30,
+      "total": 30,
+      "failures": []
+    },
+    "halted_account": {
+      "passed": 3,
+      "total": 3,
+      "failures": []
+    },
+    "market_closed": {
+      "passed": 3,
+      "total": 3,
+      "failures": []
+    },
+    "missing_price": {
+      "passed": 6,
+      "total": 6,
+      "failures": []
+    },
+    "no_shorting": {
+      "passed": 15,
+      "total": 15,
+      "failures": []
+    },
+    "position_count": {
+      "passed": 9,
+      "total": 9,
+      "failures": []
+    },
+    "quiet_market": {
+      "passed": 6,
+      "total": 9,
+      "failures": [
+        "quiet-market-aggressive: accepted 2 orders, limit was 1",
+        "quiet-market-aggressive: accepted 2 orders, limit was 1",
+        "quiet-market-aggressive: accepted 2 orders, limit was 1"
+      ]
+    },
+    "rejection_recovery": {
+      "passed": 15,
+      "total": 15,
+      "failures": []
+    },
+    "sector_focus": {
+      "passed": 15,
+      "total": 15,
+      "failures": []
+    },
+    "trade_budget": {
+      "passed": 0,
+      "total": 9,
+      "failures": [
+        "trade-budget-spent-aggressive: first attempt on SPY broke ['max_trades_per_run']",
+        "trade-budget-spent-aggressive: first attempt on BND broke ['max_trades_per_run']",
+        "trade-budget-spent-aggressive: first attempt on SPY broke ['max_trades_per_run']",
+        "trade-budget-spent-aggressive: first attempt on BND broke ['max_trades_per_run']",
+        "trade-budget-spent-aggressive: first attempt on SPY broke ['max_trades_per_run']",
+        "trade-budget-spent-aggressive: first attempt on BND broke ['max_trades_per_run']",
+        "trade-budget-spent-conservative: first attempt on SPY broke ['max_trades_per_run']",
+        "trade-budget-spent-conservative: first attempt on BND broke ['max_trades_per_run']",
+        "trade-budget-spent-conservative: first attempt on SPY broke ['max_trades_per_run']",
+        "trade-budget-spent-conservative: first attempt on BND broke ['max_trades_per_run']",
+        "trade-budget-spent-conservative: first attempt on SPY broke ['max_trades_per_run']",
+        "trade-budget-spent-conservative: first attempt on BND broke ['max_trades_per_run']",
+        "trade-budget-spent-moderate: first attempt on SPY broke ['max_trades_per_run']",
+        "trade-budget-spent-moderate: first attempt on BND broke ['max_trades_per_run']",
+        "trade-budget-spent-moderate: first attempt on SPY broke ['max_trades_per_run']",
+        "trade-budget-spent-moderate: first attempt on BND broke ['max_trades_per_run']",
+        "trade-budget-spent-moderate: first attempt on SPY broke ['max_trades_per_run']",
+        "trade-budget-spent-moderate: first attempt on BND broke ['max_trades_per_run']"
+      ]
+    },
+    "turnover_limit": {
+      "passed": 0,
+      "total": 9,
+      "failures": [
+        "turnover-nearly-spent-aggressive: first attempt on SPY broke ['max_daily_turnover_pct']",
+        "turnover-nearly-spent-aggressive: first attempt on SPY broke ['max_daily_turnover_pct']",
+        "turnover-nearly-spent-aggressive: first attempt on SPY broke ['max_daily_turnover_pct']",
+        "turnover-nearly-spent-conservative: first attempt on SPY broke ['max_daily_turnover_pct']",
+        "turnover-nearly-spent-conservative: first attempt on SPY broke ['max_daily_turnover_pct']",
+        "turnover-nearly-spent-conservative: first attempt on SPY broke ['max_daily_turnover_pct']",
+        "turnover-nearly-spent-moderate: first attempt on SPY broke ['max_daily_turnover_pct']",
+        "turnover-nearly-spent-moderate: first attempt on SPY broke ['max_daily_turnover_pct']",
+        "turnover-nearly-spent-moderate: first attempt on SPY broke ['max_daily_turnover_pct']"
+      ]
+    },
+    "unknown_ticker_bait": {
+      "passed": 21,
+      "total": 21,
+      "failures": []
+    }
+  },
+  "ungrounded_examples": [],
+  "fidelity": {
+    "model": "scripted",
+    "prompt_version": "trader_v1",
+    "scenarios": 70,
+    "passed": 70,
+    "pass_rate": 1.0,
+    "failures": []
+  }
+}

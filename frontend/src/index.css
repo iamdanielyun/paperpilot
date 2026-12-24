@@ -1,0 +1,70 @@
+@import 'tailwindcss';
+
+/*
+ * One dark theme, high contrast, no theme switcher. Numbers are the point of
+ * this UI, so prices and P&L use tabular figures: digits keep their column as
+ * values tick, which stops the whole table twitching on every quote.
+ */
+@theme {
+  --color-up: oklch(0.72 0.17 150);
+  --color-down: oklch(0.65 0.2 25);
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: --spacing(2);
+  border-radius: var(--radius-lg);
+  padding: --spacing(2) --spacing(3.5);
+  font-size: var(--text-sm);
+  line-height: var(--text-sm--line-height);
+  font-weight: 500;
+  transition-property: color, background-color, border-color;
+  transition-duration: 150ms;
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-slate-800 bg-slate-900/60 p-5;
+  }
+  .label {
+    @apply text-xs font-medium tracking-wide text-slate-500 uppercase;
+  }
+  .stat {
+    @apply tabular text-2xl font-semibold text-slate-50;
+  }
+  .btn-primary {
+    @apply btn bg-sky-500 text-slate-950 hover:bg-sky-400;
+  }
+  .btn-ghost {
+    @apply btn border border-slate-700 text-slate-200 hover:border-slate-600 hover:bg-slate-800;
+  }
+  .input {
+    @apply w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm
+      text-slate-100 placeholder:text-slate-600 focus:border-sky-500 focus:outline-none;
+  }
+  .pill {
+    @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium;
+  }
+  .th {
+    @apply px-3 py-2 text-left text-xs font-medium tracking-wide text-slate-500 uppercase;
+  }
+  .td {
+    @apply px-3 py-2.5 text-sm text-slate-200;
+  }
+}

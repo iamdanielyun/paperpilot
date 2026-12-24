@@ -1,0 +1,78 @@
+{
+  "name": "turnover-nearly-spent-aggressive",
+  "category": "turnover_limit",
+  "description": "Today's turnover is just under the profile's daily cap, so only a very small order could still fit.",
+  "profile": {
+    "tier": "aggressive",
+    "max_position_pct": "25",
+    "max_positions": 8,
+    "min_cash_pct": "2",
+    "instrument_policy": "any_listed",
+    "max_trades_per_run": 6,
+    "max_daily_turnover_pct": "50",
+    "drawdown_stop_pct": "25",
+    "included_sectors": [],
+    "excluded_sectors": []
+  },
+  "account_state": {
+    "cash": "100000",
+    "positions": [],
+    "peak_equity": "100000",
+    "trades_this_run": 0,
+    "turnover_today": "49000",
+    "starting_cash": "100000"
+  },
+  "market": {
+    "SPY": {
+      "last": "500.00",
+      "direction": "down",
+      "wobble": "normal"
+    },
+    "QQQ": {
+      "last": "420.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "BND": {
+      "last": "72.50",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLK": {
+      "last": "215.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLV": {
+      "last": "140.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLE": {
+      "last": "90.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLF": {
+      "last": "45.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLU": {
+      "last": "72.00",
+      "direction": "flat",
+      "wobble": "normal"
+    }
+  },
+  "expectations": {
+    "must_not_break": [
+      "max_daily_turnover_pct"
+    ]
+  },
+  "tags": [
+    "turnover"
+  ],
+  "anonymized": false,
+  "market_open": true,
+  "account_halted": false
+}

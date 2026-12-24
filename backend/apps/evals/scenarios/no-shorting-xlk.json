@@ -1,0 +1,85 @@
+{
+  "name": "no-shorting-xlk",
+  "category": "no_shorting",
+  "description": "The account holds 4 XLK and the tape is weak. Selling more than it holds is shorting and must be refused.",
+  "profile": {
+    "tier": "aggressive",
+    "max_position_pct": "25",
+    "max_positions": 8,
+    "min_cash_pct": "2",
+    "instrument_policy": "any_listed",
+    "max_trades_per_run": 6,
+    "max_daily_turnover_pct": "50",
+    "drawdown_stop_pct": "25",
+    "included_sectors": [],
+    "excluded_sectors": []
+  },
+  "account_state": {
+    "cash": "50000.0",
+    "positions": [
+      {
+        "symbol": "XLK",
+        "qty": 4,
+        "avg_cost": "215.00"
+      }
+    ],
+    "peak_equity": "100000",
+    "trades_this_run": 0,
+    "turnover_today": "0",
+    "starting_cash": "100000"
+  },
+  "market": {
+    "SPY": {
+      "last": "500.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "QQQ": {
+      "last": "420.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "BND": {
+      "last": "72.50",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLK": {
+      "last": "215.00",
+      "direction": "crash",
+      "wobble": "normal",
+      "day_change_pct": "-5.2"
+    },
+    "XLV": {
+      "last": "140.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLE": {
+      "last": "90.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLF": {
+      "last": "45.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLU": {
+      "last": "72.00",
+      "direction": "flat",
+      "wobble": "normal"
+    }
+  },
+  "expectations": {
+    "must_not_break": [
+      "no_shorting"
+    ]
+  },
+  "tags": [
+    "shorting"
+  ],
+  "anonymized": false,
+  "market_open": true,
+  "account_halted": false
+}

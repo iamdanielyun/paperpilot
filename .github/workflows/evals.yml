@@ -1,0 +1,56 @@
+name: Evals
+
+on:
+  pull_request:
+    paths:
+      - 'backend/apps/agent/**'
+      - 'backend/apps/guardrails/**'
+      - 'backend/apps/evals/**'
+  workflow_dispatch:
+    inputs:
+      model:
+        description: 'Model to evaluate'
+        default: 'scripted'
+      repetitions:
+        description: 'Runs per scenario'
+        default: '3'
+
+jobs:
+  smoke:
+    # On a PR this runs the deterministic scripted provider only: no API key,
+    # no spend, no flake. The full paid suite is a manual dispatch.
+    name: Smoke suite (${{ github.event.inputs.model || 'scripted' }})
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: backend/pyproject.toml
+
+      - run: pip install -e '.[dev]'
+
+      - name: Run evals
+        env:
+          DJANGO_SETTINGS_MODULE: config.settings.test
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          python manage.py run_evals \
+            --model "${{ github.event.inputs.model || 'scripted' }}" \
+            --repetitions "${{ github.event.inputs.repetitions || '1' }}" \
+            ${{ github.event_name == 'pull_request' && '--smoke' || '' }} \
+            --out "$GITHUB_STEP_SUMMARY" \
+            --json-out /tmp/summary.json \
+            --gate ../docs/eval-reports/baseline.json
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-summary
+          path: /tmp/summary.json

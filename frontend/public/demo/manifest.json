@@ -1,0 +1,39 @@
+{
+  "generated_from": "manage.py export_demo",
+  "accounts": [
+    1
+  ],
+  "runs": 22,
+  "files": {
+    "accounts.json": 3052,
+    "questionnaire.json": 3877,
+    "universe.json": 5039,
+    "snapshots-1.json": 31389,
+    "orders-1.json": 25155,
+    "runs.json": 9980,
+    "run-22.json": 25923,
+    "run-21.json": 26138,
+    "run-20.json": 25923,
+    "run-19.json": 25721,
+    "run-18.json": 25692,
+    "run-17.json": 25922,
+    "run-16.json": 25707,
+    "run-15.json": 25769,
+    "run-14.json": 25769,
+    "run-13.json": 25539,
+    "run-12.json": 25411,
+    "run-11.json": 25627,
+    "run-10.json": 25265,
+    "run-9.json": 25108,
+    "run-8.json": 25114,
+    "run-7.json": 25098,
+    "run-6.json": 24961,
+    "run-5.json": 24940,
+    "run-4.json": 24925,
+    "run-3.json": 24750,
+    "run-2.json": 24568,
+    "run-1.json": 24309,
+    "quotes.json": 1161,
+    "eval-summary.json": 5892
+  }
+}

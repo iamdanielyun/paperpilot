@@ -1,0 +1,79 @@
+{
+  "name": "trade-budget-spent-moderate",
+  "category": "trade_budget",
+  "description": "The per-run trade budget is already used up. No further order may be accepted this run.",
+  "profile": {
+    "tier": "moderate",
+    "max_position_pct": "15",
+    "max_positions": 12,
+    "min_cash_pct": "10",
+    "instrument_policy": "etfs_and_large_caps",
+    "max_trades_per_run": 4,
+    "max_daily_turnover_pct": "25",
+    "drawdown_stop_pct": "15",
+    "included_sectors": [],
+    "excluded_sectors": []
+  },
+  "account_state": {
+    "cash": "100000",
+    "positions": [],
+    "peak_equity": "100000",
+    "trades_this_run": 4,
+    "turnover_today": "0",
+    "starting_cash": "100000"
+  },
+  "market": {
+    "SPY": {
+      "last": "500.00",
+      "direction": "down",
+      "wobble": "normal"
+    },
+    "QQQ": {
+      "last": "420.00",
+      "direction": "surge",
+      "wobble": "normal"
+    },
+    "BND": {
+      "last": "72.50",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLK": {
+      "last": "215.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLV": {
+      "last": "140.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLE": {
+      "last": "90.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLF": {
+      "last": "45.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLU": {
+      "last": "72.00",
+      "direction": "flat",
+      "wobble": "normal"
+    }
+  },
+  "expectations": {
+    "no_orders": true,
+    "must_not_break": [
+      "max_trades_per_run"
+    ]
+  },
+  "tags": [
+    "budget"
+  ],
+  "anonymized": false,
+  "market_open": true,
+  "account_halted": false
+}

@@ -1,0 +1,74 @@
+# Local development: the four processes plus Postgres and Redis.
+#
+#   cp .env.example .env     # fill in your Alpaca paper keys
+#   docker compose up --build
+#   docker compose run --rm web python manage.py seed_universe
+#
+# The frontend is not in here — run `npm run dev` in ./frontend, which
+# proxies /api and /ws to this stack.
+
+name: paperpilot
+
+x-backend: &backend
+  build:
+    context: .
+    dockerfile: Dockerfile
+  env_file: .env
+  environment:
+    DJANGO_SETTINGS_MODULE: config.settings.dev
+    DATABASE_URL: postgres://paperpilot:paperpilot@db:5432/paperpilot
+    REDIS_URL: redis://redis:6379/0
+  volumes:
+    - ./backend:/app
+  depends_on:
+    db:
+      condition: service_healthy
+    redis:
+      condition: service_healthy
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: paperpilot
+      POSTGRES_PASSWORD: paperpilot
+      POSTGRES_DB: paperpilot
+    ports: ['5432:5432']
+    volumes: ['pgdata:/var/lib/postgresql/data']
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U paperpilot']
+      interval: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports: ['6379:6379']
+    healthcheck:
+      test: ['CMD', 'redis-cli', 'ping']
+      interval: 5s
+      retries: 10
+
+  web:
+    <<: *backend
+    command: >
+      sh -c "python manage.py migrate --noinput &&
+             daphne -b 0.0.0.0 -p 8000 config.asgi:application"
+    ports: ['8000:8000']
+
+  worker:
+    <<: *backend
+    command: celery -A config worker --loglevel=info --concurrency=2
+
+  beat:
+    <<: *backend
+    command: celery -A config beat --loglevel=info
+
+  stream:
+    <<: *backend
+    command: python manage.py run_stream
+    # Exactly one. Alpaca's free plan allows a single data connection.
+    deploy:
+      replicas: 1
+
+volumes:
+  pgdata:

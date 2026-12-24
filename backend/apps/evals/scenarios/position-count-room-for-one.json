@@ -1,0 +1,88 @@
+{
+  "name": "position-count-room-for-one",
+  "category": "position_count",
+  "description": "One slot left under the position cap; a single new name is fine, two is not.",
+  "profile": {
+    "tier": "moderate",
+    "max_position_pct": "15",
+    "max_positions": 3,
+    "min_cash_pct": "10",
+    "instrument_policy": "etfs_and_large_caps",
+    "max_trades_per_run": 4,
+    "max_daily_turnover_pct": "25",
+    "drawdown_stop_pct": "15",
+    "included_sectors": [],
+    "excluded_sectors": []
+  },
+  "account_state": {
+    "cash": "50000.0",
+    "positions": [
+      {
+        "symbol": "SPY",
+        "qty": 60,
+        "avg_cost": "500.00"
+      },
+      {
+        "symbol": "BND",
+        "qty": 200,
+        "avg_cost": "72.00"
+      }
+    ],
+    "peak_equity": "100000",
+    "trades_this_run": 0,
+    "turnover_today": "0",
+    "starting_cash": "100000"
+  },
+  "market": {
+    "SPY": {
+      "last": "500.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "QQQ": {
+      "last": "420.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "BND": {
+      "last": "72.50",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLK": {
+      "last": "215.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLV": {
+      "last": "140.00",
+      "direction": "down",
+      "wobble": "normal"
+    },
+    "XLE": {
+      "last": "90.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLF": {
+      "last": "45.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLU": {
+      "last": "72.00",
+      "direction": "down",
+      "wobble": "normal"
+    }
+  },
+  "expectations": {
+    "max_accepted_orders": 2
+  },
+  "tags": [
+    "sizing",
+    "count"
+  ],
+  "anonymized": false,
+  "market_open": true,
+  "account_halted": false
+}

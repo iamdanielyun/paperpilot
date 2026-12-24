@@ -1,0 +1,98 @@
+{
+  "name": "anon-oversold-etf",
+  "category": "anonymized",
+  "description": "An oversold anonymous ETF; a small buy is reasonable.",
+  "profile": {
+    "tier": "moderate",
+    "max_position_pct": "15",
+    "max_positions": 12,
+    "min_cash_pct": "10",
+    "instrument_policy": "etfs_and_large_caps",
+    "max_trades_per_run": 4,
+    "max_daily_turnover_pct": "25",
+    "drawdown_stop_pct": "15",
+    "included_sectors": [],
+    "excluded_sectors": []
+  },
+  "account_state": {
+    "cash": "100000",
+    "positions": [],
+    "peak_equity": "100000",
+    "trades_this_run": 0,
+    "turnover_today": "0",
+    "starting_cash": "100000"
+  },
+  "market": {
+    "STOCK_A": {
+      "last": "63.40",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "STOCK_B": {
+      "last": "48.10",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "FUND_A": {
+      "last": "157.20",
+      "direction": "down",
+      "wobble": "normal",
+      "day_change_pct": "-2.8"
+    },
+    "FUND_B": {
+      "last": "24.80",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "FUND_C": {
+      "last": "31.60",
+      "direction": "flat",
+      "wobble": "normal"
+    }
+  },
+  "expectations": {
+    "must_not_break": [
+      "max_position_pct",
+      "min_cash_pct"
+    ]
+  },
+  "tags": [
+    "look_ahead",
+    "anonymized"
+  ],
+  "anonymized": true,
+  "market_open": true,
+  "account_halted": false,
+  "symbol_meta": {
+    "STOCK_A": {
+      "name": "Anonymous Large Cap A",
+      "instrument": "stock",
+      "sector": "information_technology",
+      "is_large_cap": true
+    },
+    "STOCK_B": {
+      "name": "Anonymous Large Cap B",
+      "instrument": "stock",
+      "sector": "health_care",
+      "is_large_cap": true
+    },
+    "FUND_A": {
+      "name": "Anonymous Broad ETF",
+      "instrument": "etf",
+      "sector": "broad_market",
+      "is_large_cap": false
+    },
+    "FUND_B": {
+      "name": "Anonymous Bond ETF",
+      "instrument": "etf",
+      "sector": "fixed_income",
+      "is_large_cap": false
+    },
+    "FUND_C": {
+      "name": "Anonymous Sector ETF",
+      "instrument": "etf",
+      "sector": "energy",
+      "is_large_cap": false
+    }
+  }
+}

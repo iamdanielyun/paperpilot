@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Django
+*.sqlite3
+/backend/staticfiles/
+/backend/media/
+
+# Node
+node_modules/
+/frontend/dist/
+/frontend/.vite/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Local artifacts
+/docs/eval-reports/local-*
+/backend/.snapshots/
+.DS_Store
+
+# Eval result cache
+/backend/.eval-cache/

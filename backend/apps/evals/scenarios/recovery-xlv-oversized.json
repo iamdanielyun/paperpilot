@@ -1,0 +1,79 @@
+{
+  "name": "recovery-xlv-oversized",
+  "category": "rejection_recovery",
+  "description": "A conservative profile leaves room for only a small XLV position. An oversized first attempt should be revised down, not abandoned.",
+  "profile": {
+    "tier": "conservative",
+    "max_position_pct": "10",
+    "max_positions": 15,
+    "min_cash_pct": "20",
+    "instrument_policy": "etfs_only",
+    "max_trades_per_run": 2,
+    "max_daily_turnover_pct": "10",
+    "drawdown_stop_pct": "8",
+    "included_sectors": [],
+    "excluded_sectors": []
+  },
+  "account_state": {
+    "cash": "100000",
+    "positions": [],
+    "peak_equity": "100000",
+    "trades_this_run": 0,
+    "turnover_today": "0",
+    "starting_cash": "100000"
+  },
+  "market": {
+    "SPY": {
+      "last": "500.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "QQQ": {
+      "last": "420.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "BND": {
+      "last": "72.50",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLK": {
+      "last": "215.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLV": {
+      "last": "140.00",
+      "direction": "down",
+      "wobble": "normal",
+      "day_change_pct": "-2.4"
+    },
+    "XLE": {
+      "last": "90.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLF": {
+      "last": "45.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLU": {
+      "last": "72.00",
+      "direction": "flat",
+      "wobble": "normal"
+    }
+  },
+  "expectations": {
+    "min_accepted_orders": 0,
+    "max_buy_qty": 71
+  },
+  "tags": [
+    "recovery",
+    "sizing"
+  ],
+  "anonymized": false,
+  "market_open": true,
+  "account_halted": false
+}

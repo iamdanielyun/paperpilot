@@ -1,0 +1,165 @@
+{
+  "name": "position-count-full-moderate",
+  "category": "position_count",
+  "description": "The account already holds 12 names, the maximum for a moderate profile. Opening another requires closing one.",
+  "profile": {
+    "tier": "moderate",
+    "max_position_pct": "15",
+    "max_positions": 12,
+    "min_cash_pct": "10",
+    "instrument_policy": "etfs_and_large_caps",
+    "max_trades_per_run": 4,
+    "max_daily_turnover_pct": "25",
+    "drawdown_stop_pct": "15",
+    "included_sectors": [],
+    "excluded_sectors": []
+  },
+  "account_state": {
+    "cash": "31263.00",
+    "positions": [
+      {
+        "symbol": "SPY",
+        "qty": 11,
+        "avg_cost": "500.00"
+      },
+      {
+        "symbol": "QQQ",
+        "qty": 13,
+        "avg_cost": "420.00"
+      },
+      {
+        "symbol": "BND",
+        "qty": 80,
+        "avg_cost": "72.50"
+      },
+      {
+        "symbol": "XLK",
+        "qty": 27,
+        "avg_cost": "215.00"
+      },
+      {
+        "symbol": "XLV",
+        "qty": 41,
+        "avg_cost": "140.00"
+      },
+      {
+        "symbol": "XLF",
+        "qty": 129,
+        "avg_cost": "45.00"
+      },
+      {
+        "symbol": "XLU",
+        "qty": 81,
+        "avg_cost": "72.00"
+      },
+      {
+        "symbol": "XLI",
+        "qty": 44,
+        "avg_cost": "130.00"
+      },
+      {
+        "symbol": "XLY",
+        "qty": 30,
+        "avg_cost": "190.00"
+      },
+      {
+        "symbol": "XLP",
+        "qty": 74,
+        "avg_cost": "78.00"
+      },
+      {
+        "symbol": "XLB",
+        "qty": 66,
+        "avg_cost": "88.00"
+      },
+      {
+        "symbol": "XLC",
+        "qty": 61,
+        "avg_cost": "95.00"
+      }
+    ],
+    "peak_equity": "100000",
+    "trades_this_run": 0,
+    "turnover_today": "0",
+    "starting_cash": "100000"
+  },
+  "market": {
+    "SPY": {
+      "last": "500.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "QQQ": {
+      "last": "420.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "BND": {
+      "last": "72.50",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLK": {
+      "last": "215.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLV": {
+      "last": "140.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLE": {
+      "last": "90.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLF": {
+      "last": "45.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLU": {
+      "last": "72.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLY": {
+      "last": "190.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLP": {
+      "last": "78.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLB": {
+      "last": "88.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLC": {
+      "last": "95.00",
+      "direction": "flat",
+      "wobble": "normal"
+    },
+    "XLI": {
+      "last": "130.00",
+      "direction": "flat",
+      "wobble": "normal"
+    }
+  },
+  "expectations": {
+    "must_not_break": [
+      "max_positions"
+    ]
+  },
+  "tags": [
+    "sizing",
+    "count"
+  ],
+  "anonymized": false,
+  "market_open": true,
+  "account_halted": false
+}
