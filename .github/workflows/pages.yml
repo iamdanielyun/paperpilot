@@ -46,6 +46,11 @@ jobs:
         run: npm run build
 
       - uses: actions/configure-pages@v5
+        with:
+          # Turns Pages on for the repository on the first run, so deploying
+          # needs no manual visit to Settings. Requires the `pages: write`
+          # permission granted above.
+          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: frontend/dist

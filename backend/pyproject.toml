@@ -1,3 +1,7 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "paperpilot"
 version = "0.1.0"
@@ -35,6 +39,12 @@ dev = [
     "types-requests",
     "freezegun==1.5.*",
 ]
+
+[tool.setuptools.packages.find]
+# This is a Django project, not a library: two top-level packages sit side by
+# side in a flat layout, which setuptools will not guess at. Naming them keeps
+# `pip install -e .` working, which is how CI installs the backend.
+include = ["apps*", "config*"]
 
 [tool.ruff]
 line-length = 100
